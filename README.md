@@ -25,4 +25,4 @@ I also have experience with React and Vue.js.
 
 **Connect**
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-usman-3490a4119/) · [Upwork](https://www.upwork.com/freelancers/~019da0731e38b973fa)
+[Website](https://usmanhq.com/) · [LinkedIn](https://www.linkedin.com/in/muhammad-usman-3490a4119/) · [Upwork](https://www.upwork.com/freelancers/~019da0731e38b973fa)
