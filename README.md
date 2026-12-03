@@ -2,9 +2,13 @@
 
 ### Senior Full Stack Developer · Technical Lead
 
-I work on business applications, backend systems, APIs, databases, and cloud integrations. My background spans 8+ years of hands-on software development, team leadership, and development management.
+I help teams fix, extend, and modernize .NET applications in production. I have 8+ years of hands-on software development and technical leadership experience across business applications, APIs, databases, and cloud integrations.
 
-I’m especially comfortable maintaining and modernizing established applications—understanding existing business logic, troubleshooting problems, and delivering focused improvements.
+### Selected work
+
+- [Sample .NET modernization assessment](https://usmanhq.com/modernization-assessment/sample/) — a fictional example of how I map a legacy application, prioritize risks, and plan the first upgrade.
+- [ServiceDesk walkthrough](https://usmanhq.com/servicedesk-walkthrough/) — a portfolio demo I built to show job scheduling, technician permissions, and invoicing from job completion to recorded payment.
+- [ClientFlow case study](https://usmanhq.com/#clientflow) — a portfolio demo with workspace permissions, invitation handling, and client access to project progress.
 
 **Core expertise**
 
@@ -25,4 +29,4 @@ I also have experience with React and Vue.js.
 
 **Connect**
 
-[Website](https://usmanhq.com/) · [LinkedIn](https://www.linkedin.com/in/muhammad-usman-3490a4119/) · [Upwork](https://www.upwork.com/freelancers/~019da0731e38b973fa)
+[Discuss a .NET project](https://usmanhq.com/#contact) · [Upwork](https://www.upwork.com/freelancers/~019da0731e38b973fa) · [LinkedIn](https://www.linkedin.com/in/muhammad-usman-3490a4119/)
